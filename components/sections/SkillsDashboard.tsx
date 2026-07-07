@@ -1,6 +1,6 @@
 "use client";
 
-import { Cell, PolarAngleAxis, PolarGrid, Radar, RadarChart, ResponsiveContainer } from "recharts";
+import { PolarAngleAxis, PolarGrid, Radar, RadarChart, ResponsiveContainer } from "recharts";
 import { Section } from "@/components/Section";
 import { skills } from "@/lib/content";
 

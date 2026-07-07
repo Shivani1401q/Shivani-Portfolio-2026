@@ -5,7 +5,6 @@ import {
   Code2,
   Database,
   FileSpreadsheet,
-  Github,
   GraduationCap,
   LineChart,
   LucideIcon,
@@ -268,7 +267,7 @@ export const skills = [
 
 // Remove example embedded YouTube videos by default. To add your own videos,
 // add objects with `title`, `embed` (iframe URL), `thumbnail`, and `description`.
-export const videos: Array<any> = [
+export const videos = [
   {
     title: "Meet Shivani Bidari",
     date: "2026-07-07",

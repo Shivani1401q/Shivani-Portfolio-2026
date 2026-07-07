@@ -12,16 +12,17 @@ export function generateStaticParams() {
   return projects.map((project) => ({ slug: project.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const project = projects.find((item) => item.slug === params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const p = await params;
+  const project = projects.find((item) => item.slug === p.slug);
   return {
     title: project?.title ?? "Project",
     description: project?.summary
   };
 }
-
-export default function ProjectPage({ params }: { params: { slug: string } }) {
-  const project = projects.find((item) => item.slug === params.slug);
+export default async function ProjectPage({ params }: { params: Promise<{ slug: string }> }) {
+  const p = await params;
+  const project = projects.find((item) => item.slug === p.slug);
   if (!project) notFound();
 
   return (
@@ -29,9 +30,9 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
       <Nav />
       <ThemeToggle />
       <main id="main" className="mx-auto max-w-6xl px-5 pb-20 pt-28 sm:px-8">
-        <a className="inline-flex items-center gap-2 text-sm font-semibold text-aqua" href="/">
+        <Link className="inline-flex items-center gap-2 text-sm font-semibold text-aqua" href="/">
           <ArrowLeft size={17} /> Back to dashboard
-        </a>
+        </Link>
         <section className="mt-8">
           <p className="text-sm font-semibold uppercase tracking-[0.24em] text-coral">Case Study</p>
           <h1 className="mt-3 font-display text-5xl font-semibold text-white light:text-ink">{project.title}</h1>
