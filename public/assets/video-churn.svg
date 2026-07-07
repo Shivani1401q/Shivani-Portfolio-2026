@@ -1,0 +1,8 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="360" rx="28" fill="#101820"/>
+  <rect x="86" y="80" width="110" height="190" rx="18" fill="#66E3FF" opacity=".75"/>
+  <rect x="244" y="132" width="110" height="138" rx="18" fill="#C7F464" opacity=".75"/>
+  <rect x="402" y="52" width="110" height="218" rx="18" fill="#FF7A90" opacity=".75"/>
+  <path d="M120 300h400" stroke="white" stroke-width="6" stroke-linecap="round" opacity=".22"/>
+  <text x="320" y="322" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="28" font-weight="700">Customer Churn</text>
+</svg>

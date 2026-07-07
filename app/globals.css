@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --background: #071017;
+  --foreground: #eef7fb;
+}
+
+:root.light {
+  color-scheme: light;
+  --background: #f4f7fb;
+  --foreground: #101820;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at 12% 10%, rgba(102, 227, 255, 0.14), transparent 30%),
+    radial-gradient(circle at 86% 8%, rgba(255, 122, 144, 0.12), transparent 26%),
+    linear-gradient(135deg, var(--background), #101820 48%, var(--background));
+  color: var(--foreground);
+  cursor: none;
+}
+
+.light body {
+  background:
+    radial-gradient(circle at 12% 10%, rgba(102, 227, 255, 0.24), transparent 30%),
+    radial-gradient(circle at 86% 8%, rgba(255, 122, 144, 0.18), transparent 26%),
+    linear-gradient(135deg, #f4f7fb, #ffffff 48%, #eaf1f8);
+}
+
+a,
+button,
+input,
+textarea {
+  cursor: none;
+}
+
+::selection {
+  background: rgba(102, 227, 255, 0.3);
+}
+
+.glass {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.07);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(24px);
+}
+
+.light .glass {
+  border-color: rgba(9, 19, 28, 0.1);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.premium-text {
+  background: linear-gradient(90deg, #66e3ff, #c7f464, #ff7a90, #a78bfa, #66e3ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 8s linear infinite;
+}
+
+.noise {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E");
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 50;
+  border-radius: 999px;
+  background: #66e3ff;
+  color: #071017;
+  padding: 0.75rem 1rem;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

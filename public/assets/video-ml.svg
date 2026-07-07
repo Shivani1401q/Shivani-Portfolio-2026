@@ -1,0 +1,9 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="360" rx="28" fill="#071017"/>
+  <path d="M92 246c72-104 139-23 204-112 54-74 116-56 252 78" stroke="#66E3FF" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="92" cy="246" r="16" fill="#C7F464"/>
+  <circle cx="296" cy="134" r="16" fill="#FF7A90"/>
+  <circle cx="548" cy="212" r="16" fill="#A78BFA"/>
+  <rect x="130" y="74" width="380" height="212" rx="26" stroke="white" opacity=".15"/>
+  <text x="320" y="322" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="28" font-weight="700">ML Workflow</text>
+</svg>

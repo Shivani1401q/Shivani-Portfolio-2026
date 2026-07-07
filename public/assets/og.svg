@@ -1,0 +1,9 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#071017"/>
+  <circle cx="160" cy="130" r="160" fill="#66E3FF" opacity=".22"/>
+  <circle cx="990" cy="480" r="210" fill="#FF7A90" opacity=".2"/>
+  <circle cx="600" cy="120" r="120" fill="#C7F464" opacity=".15"/>
+  <text x="90" y="270" fill="white" font-family="Arial, sans-serif" font-size="72" font-weight="800">Shivani — Cybersecurity & Data</text>
+  <text x="96" y="350" fill="#66E3FF" font-family="Arial, sans-serif" font-size="34" font-weight="700">Security, Analytics, and Practical Projects.</text>
+  <text x="96" y="430" fill="#C7D3DC" font-family="Arial, sans-serif" font-size="28">Certifications • Projects • Experience</text>
+</svg>

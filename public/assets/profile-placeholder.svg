@@ -1,0 +1,10 @@
+<svg width="720" height="720" viewBox="0 0 720 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="720" rx="44" fill="#071017"/>
+  <circle cx="360" cy="238" r="118" fill="#66E3FF" opacity=".92"/>
+  <path d="M137 664c24-142 112-218 223-218s199 76 223 218H137Z" fill="#FF7A90" opacity=".9"/>
+  <path d="M142 128c102-88 239-99 353-45 93 44 148 129 172 217" stroke="#C7F464" stroke-width="18" stroke-linecap="round" opacity=".55"/>
+  <path d="M119 501c48-91 132-144 246-144 89 0 159 32 212 96" stroke="#A78BFA" stroke-width="18" stroke-linecap="round" opacity=".6"/>
+  <rect x="92" y="92" width="536" height="536" rx="36" stroke="white" opacity=".16"/>
+  <text x="360" y="614" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="34" font-weight="700">Profile Image</text>
+  <text x="360" y="653" text-anchor="middle" fill="#B8C7D3" font-family="Arial, sans-serif" font-size="20">Replace with a professional photo</text>
+</svg>
